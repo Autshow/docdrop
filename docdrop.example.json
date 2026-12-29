@@ -1,0 +1,10 @@
+{
+  "db": "/home/sub/.local/share/docdrop/library.db",
+  "library_dir": "/home/sub/.local/share/docdrop/library",
+  "report": "/home/sub/.local/share/docdrop/report.html",
+  "drox_url": "http://127.0.0.1:8787",
+  "ocr_model": "nemotron-super",
+  "drox_timeout_seconds": 120,
+  "max_file_mb": 25,
+  "ocr_prompt": "Transcribe all text in this image into clean Markdown. Preserve headings, lists, tables, and reading order. Output only the Markdown."
+}
